@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Playfair Display', Georgia, Cambria, serif;
+    --font-serif: 'Source Serif 4', Georgia, Cambria, serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Classical Archival Vellum & Copperplate Ink Palette (Light) */
+    --bg-canvas: #f5efe4;
+    --bg-paper: #fcf9f2;
+    --bg-inset: #efe7d6;
+    --bg-elevated: #faf5ea;
+    --ink-primary: #1c1815;
+    --ink-secondary: #4a4237;
+    --ink-muted: #6e6353;
+    --border-hairline: #d6cbb7;
+    --border-strong: #b8a98f;
+    --accent-lapis: #1c3d5a;
+    --accent-lapis-soft: #e6ecf0;
+    --accent-crimson: #8f2d27;
+    --accent-bronze: #8a5a28;
+    --accent-verdigris: #285e4b;
+  }
+
+  .dark {
+    /* Midnight Scholar Library Palette (Dark) */
+    --bg-canvas: #141210;
+    --bg-paper: #1c1916;
+    --bg-inset: #25211c;
+    --bg-elevated: #221e1a;
+    --ink-primary: #efe9df;
+    --ink-secondary: #cbc1b2;
+    --ink-muted: #9a8f7e;
+    --border-hairline: #363029;
+    --border-strong: #52483c;
+    --accent-lapis: #8bb4dc;
+    --accent-lapis-soft: #1f2b37;
+    --accent-crimson: #e0726a;
+    --accent-bronze: #d6a45c;
+    --accent-verdigris: #64b093;
+  }
+
+  body {
+    font-family: var(--font-serif);
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    background-image: radial-gradient(rgba(138, 90, 40, 0.045) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-code {
+  font-family: var(--font-mono);
+}
+
+/* Classical Editorial Double Rule */
+.classical-double-rule {
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border-hairline);
+  height: 4px;
+}
+
+/* Classical Engraved Drop Cap for Opening Chapter Paragraph */
+.classical-drop-cap::first-letter {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 3.35rem;
+  line-height: 0.84;
+  float: left;
+  margin-right: 0.7rem;
+  margin-top: 0.22rem;
+  padding: 0.15rem 0.35rem;
+  color: var(--accent-lapis);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-inset);
+}
+
+/* KaTeX overflow protection & optical dark mode matching */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.55rem 0;
+  margin: 0.85rem 0;
+}
+
+.katex {
+  font-size: 1.06em;
+  color: var(--ink-primary);
+}

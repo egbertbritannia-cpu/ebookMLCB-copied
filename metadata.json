@@ -1,0 +1,8 @@
+{
+  "name": "Machine Learning Cơ Bản — Giáo Trình & Phòng Thí Nghiệm Tương Tác",
+  "description": "Ứng dụng đọc giáo trình Machine Learning Cơ Bản (Vũ Hữu Tiệp) với công thức toán KaTeX, hình minh họa gốc, mã nguồn Python/Notebook và phòng thí nghiệm mô phỏng thuật toán học máy tương tác trực quan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
