@@ -15,3 +15,10 @@
 
 # more gitignore templates https://www.atlassian.com/git/tutorials/saving-changes/gitignore
 .vscode/
+node_modules/
+dist/
+vercel-reader/
+/public/LICENSE.md
+.vercel/
+.env*
+!.env.example

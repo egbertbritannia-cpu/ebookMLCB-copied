@@ -398,7 +398,10 @@ export const App: React.FC = () => {
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[var(--ink-muted)]">
           <p className="font-editorial">
             Bản thảo giáo trình, hình vẽ toán học và mã nguồn thuộc tác giả Vũ Hữu Tiệp
-            (machinelearningcoban.com) · Thiết kế ấn bản khảo luận cổ điển tương tác.
+            {' '}· <a className="underline" href="https://machinelearningcoban.com/">Trang của tác giả</a>
+            {' '}· <a className="underline" href="https://github.com/tiepvupsu/ebookMLCB">Nguồn giáo trình</a>
+            {' '}· <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+            {' '}· Ấn bản đọc và thí nghiệm tương tác.
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <button

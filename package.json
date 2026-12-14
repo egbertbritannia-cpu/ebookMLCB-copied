@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "tsx server.ts",
     "build": "vite build",
+    "build:vercel": "node scripts/prepare-vercel-reader.mjs && npm run build",
     "start": "node server.ts",
     "lint": "tsc --noEmit"
   },
