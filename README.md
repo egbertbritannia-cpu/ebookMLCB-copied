@@ -10,4 +10,17 @@ Nếu bạn gặp bất cứ lỗi nào hoặc cho rằng nội dung có thể �
 
 *Click Star nếu bạn thấy nội dung cuốn sách có ích. Cảm ơn bạn.*
 
+## Bản đọc tương tác trên Vercel
+
+[Mở website](https://ebookmlcb-copied.vercel.app/). Vercel lấy mã từ GitHub. Các lần push lên `master` cập nhật production, còn push lên nhánh khác tạo bản preview.
+
+Để kiểm tra bước build trên máy:
+
+```sh
+npm ci
+npm run build:vercel
+```
+
+Bước build đóng gói nội dung chương và các tệp mã nguồn cần cho API. Hình minh họa và các tệp lớn được tải từ GitHub theo commit của bản triển khai.
+
 
